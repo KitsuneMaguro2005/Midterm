@@ -1,0 +1,61 @@
+.container {
+  padding: 20px;
+  max-width: 50%;
+  margin: auto;
+  background: white;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+ืnav{
+    background-color: #ffffff;
+    overflow: hidden;
+}
+header{
+    color: #000000;
+    font-size: 13px;
+    background-color: rgb(105, 245, 245);
+    padding-left: 60px;
+    width: 96%;
+    height: 100%;
+}
+footer{
+    color: #ffffff;
+    font-size: 13px;
+    background-color: rgb(0, 0, 0);
+    padding-left: 60px;
+    text-align: center;
+    width: 96%;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #78cbff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+button:hover{
+    background: #45a049;
+}
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+nav a {
+  float: left;
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+}
+
+nav a:hover {
+  background: #ddd;
+  color: black;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กรอกข้อมูล</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Login.html">
+    <link rel="stylesheet" href="Register.html">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+           background-color: rgb(105, 245, 245);
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+       <header style="text-align: center;"><h1>สมัครสมาชิก</h1></header>
+   <div class="container">
+      <form id="registerpage1Form">
+      <label>เลขประจำตัวประชาชน :</label>
+      <input type="text" id="id" placeholder="กรอกเลขประจำตัวประชาชน" required>
+      <label>ชื่อ :</label>
+      <input type="text" id="username" placeholder="ชื่อ" required>
+      <label>นามสกุล :</label>
+      <input type="text" id="surename" placeholder="นามสกุล" required>
+      <label>เพศ :</label>
+      <input type="radio">
+        <label>ชาย</label>
+        <input type="radio">
+        <label>หญิง</label>
+        <br>
+      <label>อายุ:</label>
+      <input type="text" id="Age" placeholder="อายุ" required>
+      <label>ที่อยู่:</label>
+      <input type="text" id="Address" placeholder="ที่อยู่" required>
+      <label>จังหวัด:</label>
+      <input type="text" id="password" placeholder="จังหวัด" required>
+      <label>ประเทศ:</label>
+      <input type="text" id="password" placeholder="ประเทศ" required>
+      <label>รหัสไปรษณีย์:</label>
+      <input type="text" id="password" placeholder="รหัสไปษณีย์" required>
+      <label>เบอร์โทรศัพท์:</label>
+      <input type="text" id="password" placeholder="เบอร์โทรศัพท์" required>
+      <label>อีเมลล์:</label>
+      <input type="text" id="password" placeholder="อีเมลล์" required>
+      <label>รหัสผ่าน:</label>
+      <input type="text" id="password" placeholder="รหัสผ่าน" required>
+      <label>วัน/เดือน/ปี เกิด:</label>
+      <input type="date" id="password" placeholder="วว/ดด/ปปปป" required>
+        <br>
+      <button type="submit">สมัครสมาชิก</button></a>
+      
+      <br>
+      <script>
+    document.getElementById("registerpage1Form").addEventListener("submit", function(event) {
+      event.preventDefault(); 
+      alert("สมัครสมาชิกสำเร็จ");
+      window.location.href = "Login.html";
+    });
+      </script>
+  </div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ / ลงทะเบียน</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="registerpage1.html">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+           background-color: rgb(105, 245, 245);
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <header style="text-align: center;"><h1>เข้าสู่ระบบ / ลงทะเบียน</h1></header>
+   <div class="container">
+    <form>
+        <select style="background-color: rgb(162, 155, 155);color: white;  border-radius: 5px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.2);width: 100px;height: 40px;" name="เลือกประเภท">
+            <option value="เลือกประเภท">เลือกประเภท</option>
+            <option value="ผู้หางาน">ผู้หางาน</option>
+            <option value="นายจ้าง">นายจ้าง</option>
+        </select>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+    </form>
+      <form id="loginForm">
+        <table>
+            <tr>
+            </tr>
+        </table>
+      <label>เลขประจำตัวประชาชน :</label>
+      <input type="text" id="username" placeholder="กรอกรหัสผู้ใช้" required>
+
+      <label>รหัสผ่าน:</label>
+      <input type="password" id="password" placeholder="กรอกรหัสผ่าน" required>
+
+      <button type="submit">เข้าสู่ระบบ</button>
+      <br>
+      <p style="text-align: center;">หากท่านยังไม่มีรหัสผู้ใช้งาน</p>
+    </form>
+          <a href="Register.html"><button style="background-color: rgb(255, 255, 255);border: 1px solid black;color: black;" type="submit">สมัครสมาชิก</button></a>
+    <p id="errorMsg" style="color:red; margin-top:10px;"></p>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+      event.preventDefault(); 
+
+      const correctID = "1166109050326";  
+      const correctPass = "0593828"; 
+
+      const username = document.getElementById("username").value.trim();
+      const password = document.getElementById("password").value.trim();
+      const errorMsg = document.getElementById("errorMsg");
+
+      if (username === "" || password === "") {
+        errorMsg.textContent = "กรุณากรอกข้อมูลให้ครบถ้วน";
+      } else if (username !== correctID || password !== correctPass) {
+        errorMsg.textContent = "รหัสผู้ใช้หรือรหัสผ่านไม่ถูกต้อง";
+      } else {
+        errorMsg.textContent = "";
+        alert("เข้าสู่ระบบสำเร็จ!");
+        window.location.href = "index.html"; 
+      }
+    });
+  </script>
+  </div>
+</body>
+</html>
